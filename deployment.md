@@ -16,7 +16,7 @@ npm run build
 
 2. El directorio `dist/` contiene los archivos estáticos listos para desplegar.
 
-3. Configurar las variables de entorno en el hosting:
+3. Configurar las variables de entorno en el hosting (obtén los valores en [Auth0 Dashboard](https://manage.auth0.com) → Applications → tu-app):
 
 ```
 VITE_AUTH0_DOMAIN=vzlaubica.us.auth0.com
